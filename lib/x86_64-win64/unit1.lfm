@@ -1,0 +1,164 @@
+object Calculadora: TCalculadora
+  Left = 863
+  Height = 598
+  Top = 146
+  Width = 585
+  Caption = 'Calculadora'
+  ClientHeight = 598
+  ClientWidth = 585
+  DesignTimePPI = 120
+  LCLVersion = '4.0.0.4'
+  OnClick = OperacaoClick
+  object edtVisor: TEdit
+    Left = 24
+    Height = 28
+    Top = 40
+    Width = 536
+    ReadOnly = True
+    TabOrder = 0
+  end
+  object btn0: TButton
+    Left = 16
+    Height = 31
+    Top = 176
+    Width = 94
+    Caption = '0'
+    TabOrder = 1
+    OnClick = NumeroClick
+  end
+  object btn1: TButton
+    Left = 168
+    Height = 31
+    Top = 176
+    Width = 94
+    Caption = '1'
+    TabOrder = 2
+    OnClick = NumeroClick
+  end
+  object btn2: TButton
+    Left = 328
+    Height = 31
+    Top = 176
+    Width = 94
+    Caption = '2'
+    TabOrder = 3
+    OnClick = NumeroClick
+  end
+  object btn3: TButton
+    Left = 16
+    Height = 31
+    Top = 256
+    Width = 94
+    Caption = '3'
+    TabOrder = 4
+    OnClick = NumeroClick
+  end
+  object btn4: TButton
+    Left = 168
+    Height = 31
+    Top = 256
+    Width = 94
+    Caption = '4'
+    TabOrder = 5
+    OnClick = NumeroClick
+  end
+  object btn5: TButton
+    Left = 328
+    Height = 31
+    Top = 256
+    Width = 94
+    Caption = '5'
+    TabOrder = 6
+    OnClick = NumeroClick
+  end
+  object btn6: TButton
+    Left = 16
+    Height = 31
+    Top = 328
+    Width = 94
+    Caption = '6'
+    TabOrder = 7
+    OnClick = NumeroClick
+  end
+  object btn7: TButton
+    Left = 168
+    Height = 31
+    Top = 328
+    Width = 94
+    Caption = '7'
+    TabOrder = 8
+    OnClick = NumeroClick
+  end
+  object btn8: TButton
+    Left = 328
+    Height = 31
+    Top = 328
+    Width = 94
+    Caption = '8'
+    TabOrder = 9
+    OnClick = NumeroClick
+  end
+  object btn9: TButton
+    Left = 16
+    Height = 31
+    Top = 400
+    Width = 94
+    Caption = '9'
+    TabOrder = 10
+    OnClick = NumeroClick
+  end
+  object btnSoma: TButton
+    Left = 472
+    Height = 31
+    Top = 176
+    Width = 94
+    Caption = '+'
+    TabOrder = 11
+    OnClick = OperacaoClick
+  end
+  object btnSub: TButton
+    Left = 472
+    Height = 31
+    Top = 256
+    Width = 94
+    Caption = '-'
+    TabOrder = 12
+    OnClick = OperacaoClick
+  end
+  object btnMult: TButton
+    Left = 472
+    Height = 31
+    Top = 328
+    Width = 94
+    Caption = '*'
+    TabOrder = 13
+    OnClick = OperacaoClick
+  end
+  object btnDiv: TButton
+    Left = 472
+    Height = 31
+    Top = 400
+    Width = 94
+    Caption = '/'
+    TabOrder = 14
+    OnClick = OperacaoClick
+  end
+  object btnIgual: TButton
+    Left = 352
+    Height = 31
+    Top = 528
+    Width = 94
+    Caption = '='
+    TabOrder = 15
+    OnClick = btnIgualClick
+  end
+  object btnLimpar: TButton
+    Left = 472
+    Height = 31
+    Top = 528
+    Width = 94
+    Caption = 'C'
+    TabOrder = 16
+    OnClick = btnLimparClick
+  end
+end
